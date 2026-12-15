@@ -1,0 +1,249 @@
+{
+  "about": {
+    "browser": "chrome",
+    "version": "22.3.0"
+  },
+  "advanced": {
+    "altMode": true,
+    "escKey": true
+  },
+  "showall": true,
+  "lang": "en",
+  "dark": "system",
+  "favicon": "",
+  "tabtitle": "",
+  "greeting": "",
+  "greetingsize": "3",
+  "greetingsmode": "auto",
+  "pagegap": 3.5,
+  "pagewidth": 1500,
+  "time": true,
+  "main": false,
+  "dateformat": "auto",
+  "quicklinks": true,
+  "textShadow": 0.175,
+  "announcements": "major",
+  "review": -1,
+  "css": "",
+  "hide": {
+    "settingsicon": true
+  },
+  "linkstyle": "medium",
+  "linktitles": true,
+  "linkbackgrounds": true,
+  "linknewtab": false,
+  "linksrow": "5",
+  "linkiconradius": "2.4",
+  "linkgroups": {
+    "on": false,
+    "selected": "           ",
+    "groups": [
+      "           "
+    ],
+    "pinned": [],
+    "synced": []
+  },
+  "backgrounds": {
+    "type": "images",
+    "fadein": 300,
+    "blur": 0,
+    "bright": 0.84,
+    "frequency": "tabs",
+    "color": "#185A63",
+    "urls": "",
+    "images": "bonjourr-images-daylight",
+    "videos": "bonjourr-videos-daylight",
+    "mute": true,
+    "queries": {},
+    "texture": {
+      "type": "none",
+      "opacity": 0.4,
+      "size": 100
+    },
+    "pausedImage": {
+      "color": "#0c260c",
+      "urls": {
+        "full": "https://images.unsplash.com/photo-1470058869958-2a77ade41c02?ixid=M3w4ODczOHwwfDF8YWxsfHx8fHx8fHx8MTc4MjQ2NTE4Mnw&ixlib=rb-4.1.0&auto=format&fit=crop&crop=entropy&h=1536&w=2732&q=80",
+        "medium": "https://images.unsplash.com/photo-1470058869958-2a77ade41c02?ixid=M3w4ODczOHwwfDF8YWxsfHx8fHx8fHx8MTc4MjQ2NTE4Mnw&ixlib=rb-4.1.0&auto=format&fit=crop&crop=entropy&h=768&w=1366&q=50",
+        "small": "https://images.unsplash.com/photo-1470058869958-2a77ade41c02?ixid=M3w4ODczOHwwfDF8YWxsfHx8fHx8fHx8MTc4MjQ2NTE4Mnw&ixlib=rb-4.1.0&auto=format&fit=crop&crop=entropy&h=154&w=273&q=60"
+      },
+      "city": "Asheville",
+      "country": "United States",
+      "download": "https://unsplash.com/photos/qLW70Aoo8BE/download?ixid=M3w4ODczOHwwfDF8YWxsfHx8fHx8fHx8MTc4MjQ2NTE4Mnw",
+      "exif": {
+        "aperture": "4.0",
+        "exposure_time": "1/125",
+        "focal_length": "55.0",
+        "iso": 100,
+        "make": "SONY",
+        "model": "ILCE-7M2",
+        "name": "SONY, ILCE-7M2"
+      },
+      "name": "Chris Abney",
+      "format": "image",
+      "page": "https://unsplash.com/photos/area-covered-with-green-leafed-plants-qLW70Aoo8BE",
+      "username": "chrisabney"
+    }
+  },
+  "clock": {
+    "size": 1.375,
+    "ampm": false,
+    "analog": false,
+    "seconds": true,
+    "ampmlabel": false,
+    "ampmposition": "top-left",
+    "worldclocks": false,
+    "timezone": "auto"
+  },
+  "worldclocks": [],
+  "analogstyle": {
+    "face": "none",
+    "hands": "modern",
+    "shape": "round",
+    "border": "#ffff",
+    "background": "#fff2"
+  },
+  "weather": {
+    "city": "Kolkata",
+    "unit": "metric",
+    "show_unit": false,
+    "provider": "",
+    "moreinfo": "none",
+    "forecast": "auto",
+    "temperature": "actual",
+    "geolocation": "precise"
+  },
+  "greetingscustom": {
+    "morning": "",
+    "afternoon": "",
+    "evening": "",
+    "night": ""
+  },
+  "notes": {
+    "on": false,
+    "opacity": 0.1,
+    "width": 40,
+    "align": "left",
+    "text": "## Edit this note!\n\n[ ] With markdown titles, lists, and checkboxes\n\n[ ] Learn more on https://bonjourr.fr/docs/overview#notes"
+  },
+  "searchbar": {
+    "on": false,
+    "opacity": 0.1,
+    "background": "#fff0",
+    "width": 36,
+    "newtab": true,
+    "suggestions": true,
+    "engine": "google",
+    "request": "",
+    "placeholder": ""
+  },
+  "quotes": {
+    "on": false,
+    "type": "classic",
+    "frequency": "day",
+    "author": false,
+    "last": 1797141975323
+  },
+  "pomodoro": {
+    "on": false,
+    "mode": "pomodoro",
+    "pause": 0,
+    "end": 0,
+    "timeFor": {
+      "pomodoro": 1500,
+      "break": 300,
+      "longbreak": 1200
+    },
+    "focus": false,
+    "sound": true,
+    "volume": 0.7,
+    "alarm": "marimba",
+    "history": []
+  },
+  "font": {
+    "color": "#ffffff",
+    "size": "13.45",
+    "family": "",
+    "system": true,
+    "weightlist": [
+      "300",
+      "400",
+      "600",
+      "700",
+      "800"
+    ],
+    "weight": "700"
+  },
+  "supporters": {
+    "enabled": true,
+    "closedMonth": 12
+  },
+  "move": {
+    "selection": "single",
+    "layouts": {
+      "single": {
+        "grid": [
+          [
+            "time"
+          ],
+          [
+            "quicklinks"
+          ]
+        ],
+        "items": {
+          "searchbar": {
+            "text": "",
+            "box": "center"
+          }
+        }
+      }
+    }
+  },
+  "linksapenci": {
+    "_id": "linksapenci",
+    "icon": {
+      "type": "auto"
+    },
+    "order": 2,
+    "parent": "           ",
+    "title": "",
+    "url": "https://mail.google.com"
+  },
+  "linksedkkip": {
+    "_id": "linksedkkip",
+    "icon": {
+      "type": "auto"
+    },
+    "order": 3,
+    "parent": "           ",
+    "title": "",
+    "url": "https://monkeytype.com"
+  },
+  "linksfrccmg": {
+    "_id": "linksfrccmg",
+    "icon": {
+      "type": "auto"
+    },
+    "order": 0,
+    "parent": "           ",
+    "title": "",
+    "url": "https://youtube.com"
+  },
+  "linkslbnbbe": {
+    "_id": "linkslbnbbe",
+    "icon": {
+      "type": "auto"
+    },
+    "order": 1,
+    "parent": "           ",
+    "title": "",
+    "url": "https://chatgpt.com"
+  },
+  "linksrqfojr": {
+    "_id": "linksrqfojr",
+    "order": 4,
+    "parent": "           ",
+    "title": "",
+    "url": "https://modrinth.com"
+  }
+}
